@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-11T01:23:04.442Z",
+  "updated": "2026-12-12T01:21:26.093Z",
   "items": [
+    {
+      "title": "Esta semana en el OHIS",
+      "link": "https://www.internationaloliveoil.org/esta-semana-en-el-ohis-31/?lang=es",
+      "description": "",
+      "pubDate": "Fri, 11 Dec 2026 11:15:20 +0000"
+    },
     {
       "title": "El COI celebra el Día Mundial del Olivo en Marruecos y refuerza su agenda de sostenibilidad ",
       "link": "https://www.internationaloliveoil.org/el-coi-celebra-el-dia-mundial-del-olivo-en-marruecos-y-refuerza-su-agenda-de-sostenibilidad/?lang=es",
@@ -54,12 +60,6 @@
       "link": "https://www.internationaloliveoil.org/uruguay-acoge-hoy-la-ceremonia-de-entrega-de-la-tercera-edicion-del-premio-a-la-calidad-mario-solinas-para-el-hemisferio-sur/?lang=es",
       "description": "",
       "pubDate": "Tue, 10 Nov 2026 09:49:43 +0000"
-    },
-    {
-      "title": "Esta semana en OHIS",
-      "link": "https://www.internationaloliveoil.org/esta-semana-en-ohis-9/?lang=es",
-      "description": "",
-      "pubDate": "Fri, 06 Nov 2026 10:06:20 +0000"
     }
   ]
 }
